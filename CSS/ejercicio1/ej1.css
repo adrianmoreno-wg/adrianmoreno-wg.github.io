@@ -1,0 +1,99 @@
+#p1 {
+    text-align: right;
+    font-style: italic;
+}
+
+#p2 {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+
+#p3 {
+    font-family: 'Courier New', Courier, monospace;
+    size: 120%;
+}
+#p4 {
+    font-weight: bold;
+    text-shadow: -4px 4px 4px green;
+}
+
+div {
+    display: flex;
+    border-radius: 15px;
+    height: 200px;
+    width: 400px;
+
+}
+
+#div1 {
+    background-color: rgb(185, 211, 143);
+    display: inline-block;
+}
+
+a {
+    color: white;
+    height: 50px;
+    width: 100px;
+}
+
+#div1 > #a {
+    background-color: red;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div1 > #b {
+    background-color: green;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div1 > #c {
+    background-color: blue;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div2 {
+    background-color: rgb(129, 207, 203);
+    display: inline-block;
+}
+
+#div2 > #a {
+    background-color: red;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div2 > #b {
+    background-color: green;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div2 > #c {
+    background-color: blue;
+    height: 50px;
+    width: 100px;
+    border-radius: 0px;
+}
+
+#div3 {
+    background-color: rgb(188, 131, 196);
+    display: block;
+}
+
+#div3 > a {
+    text-decoration: none;
+}
+
+#div3 > a:hover {
+    color: black;
+    font-size: bold;
+    text-decoration: underline;
+}
