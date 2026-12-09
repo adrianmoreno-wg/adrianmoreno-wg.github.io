@@ -1,0 +1,26 @@
+div {
+    width: 200px;
+    height: 200px;
+    border-width: 4px;
+    border-style: solid;
+    background-image: url(../img/dancing.gif);
+    background-size: 50px 50px;
+}
+
+#a {
+    border-color: red;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#b {
+    border-color: blue;
+    background-position: bottom;
+    background-repeat: repeat-x;
+}
+
+#c {
+    border-color: green;
+    background-repeat: repeat-y;
+    background-position: right;
+}

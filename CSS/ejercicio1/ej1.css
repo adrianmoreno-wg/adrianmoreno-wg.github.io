@@ -22,16 +22,17 @@ div {
     border-radius: 15px;
     height: 200px;
     width: 400px;
-
 }
 
 #div1 {
     background-color: rgb(185, 211, 143);
     display: inline-block;
+    vertical-align: top;
 }
 
 a {
     color: white;
+    display: inline-block;
     height: 50px;
     width: 100px;
 }
@@ -41,6 +42,7 @@ a {
     height: 50px;
     width: 100px;
     border-radius: 0px;
+    display: inline-block;
 }
 
 #div1 > #b {
@@ -60,6 +62,7 @@ a {
 #div2 {
     background-color: rgb(129, 207, 203);
     display: inline-block;
+    vertical-align: top;
 }
 
 #div2 > #a {
@@ -85,7 +88,7 @@ a {
 
 #div3 {
     background-color: rgb(188, 131, 196);
-    display: block;
+    display: inline-block;
 }
 
 #div3 > a {
