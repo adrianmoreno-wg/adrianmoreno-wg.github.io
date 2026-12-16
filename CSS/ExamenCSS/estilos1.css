@@ -1,0 +1,59 @@
+body {
+    margin: 0px;
+    font-family: sans-serif;
+    background-color: lightblue;
+    color: black;
+}
+
+.cabecera {
+    display: flex;
+}
+
+.marca {
+    display: flex;
+    justify-content: left;
+    text-transform: uppercase;
+}
+
+.enlaces {
+    display: flex;
+    justify-content: right;
+    text-decoration: none;
+}
+
+.enlaces:hover {
+    color: black;
+}
+
+.fila-tarjetas {
+    display: flex;
+    align-items: center;
+    padding: 2%;
+}
+
+.ficha {
+    justify-content: flex-start;
+    align-content: left;
+    flex-direction: column;}
+
+.zona-principal h1 {
+    text-shadow: 3px 3px 3px black;
+}
+
+.accion {
+    text-decoration: none;
+    background-color: aliceblue;
+    color: black;
+}
+
+.accion:hover {
+    background-color: black;
+    color: aliceblue;
+}
+
+.pie {
+    color: aliceblue;
+    text-align: right;
+    background-color: black;
+    padding: 3%;
+}
